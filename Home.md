@@ -8,4 +8,4 @@ Bitmark.co shall serve as the flagship website inline with the vision and missio
 
 ### Scope: 
 
-# Proposed Outline (Bitmark.co Website)
+# Proposed Bitmark.co Outline
