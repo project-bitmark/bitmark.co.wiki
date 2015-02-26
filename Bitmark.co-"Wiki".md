@@ -1,1 +1,1 @@
-# Bitmark.co wiki - Executive Summary:
+# Executive Summary:
