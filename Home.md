@@ -1,4 +1,4 @@
-### Bitmark.co - Wiki**
+# Bitmark.co - Wiki
 ***
 
 # Executive Summary:
