@@ -1,1 +1,1 @@
-# Thanks for visiting the Bitmark.co wiki!
+# Bitmark.co wiki - Executive Summary:
