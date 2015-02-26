@@ -1,0 +1,1 @@
+# Thanks for visiting the Bitmark.co wiki!
