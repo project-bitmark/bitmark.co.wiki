@@ -1,1 +1,2 @@
 # Executive Summary:
+Bitmark.co shall serve as the flagship website inline with the vision and mission of Project Bitmark, and the projects many advancements (i.e.: [Marking](https://github.com/project-bitmark/marking/wiki)). The Project is a focused initiative to create an every day use currency, and develop it's scope to scale globally. 
