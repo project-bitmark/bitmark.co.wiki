@@ -7,3 +7,5 @@ Bitmark.co shall serve as the flagship website inline with the vision and missio
 ## Overview:
 
 ### Scope: 
+
+# Proposed Outline (Bitmark.co Website)
