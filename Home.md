@@ -9,3 +9,9 @@ Bitmark.co shall serve as the flagship website inline with the vision and missio
 ### Scope: 
 
 # Proposed Bitmark.co Outline
+
+
+
+##  Marking Doc's
+##  Marking Use cases
+##  Focused GTM Ideas
