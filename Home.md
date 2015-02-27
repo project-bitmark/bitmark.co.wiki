@@ -12,7 +12,29 @@ Bitmark.co shall serve as the flagship website inline with the vision and missio
 
 
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
 
 
 
