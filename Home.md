@@ -41,7 +41,7 @@ x
 
 
 
-
+![Bitmark.co VPS](http://i.imgur.com/RkPEW6r.png)
 
 
 # Additional Project Focus#
