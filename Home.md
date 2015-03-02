@@ -48,7 +48,7 @@ x
 ##  Marking Doc's
 ##  Marking Use cases:
 
-1. 1. How are Marking paid when multiple people are marked at the same time. 
+1.  How are Marking paid when multiple people are marked at the same time. 
 
  -  Marking needs to  distinguish between multiple people being marked by 1 person / entity.
 
