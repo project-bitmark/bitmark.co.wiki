@@ -46,5 +46,12 @@ x
 
 # Additional Project Focus#
 ##  Marking Doc's
-##  Marking Use cases
+##  Marking Use cases:
+
+1. 1. How are Marking paid when multiple people are marked at the same time. 
+
+ -  Marking needs to  distinguish between multiple people being marked by 1 person / entity.
+
+ -  If I --> mark "markpfennig & leathan & deiu" 10 marks....is that 10 each or 3.334 each?
+ -  Ensure that they don't all go the the 1st person in the list
 ##  Focused GTM Ideas
