@@ -56,8 +56,10 @@ x
  -  Ensure that they don't all go the the 1st person in the list
 
 
-    mark ?list-of-recipients ?amount ?reason
-    list-of-recipients = white-space separated list of aliases
+# Answer
+
+mark ?list-of-recipients ?amount ?reason
+list-of-recipients = white-space separated list of aliases
 
 this is just shorthand for doing multiple markings which share a reason and amount, equiv to
 mark leathan 10 reason
